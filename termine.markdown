@@ -8,7 +8,6 @@ permalink: /unsere-termine/
 
 Unsere wöchentlichen Gruppentreffen vor Ort finden zu folgenden Zeiten statt und dauern ungefähr zwei Stunden:
 
-- ~~Dienstags um 18:00 Uhr~~  _Findet aktuell nicht statt / Sommerpause_
 - Mittwochs um 16:45 Uhr 
 - Samstags um 14:00 Uhr
 
@@ -22,7 +21,6 @@ Außer den direkten Selbsthilfegruppen-Terminen vor Ort haben sich über die Zei
 
 - **[Online-Treffen]({{site.baseurl}}{% link online-treffen.markdown %})**: Jeder 1. Dienstag im Monat ab 19 Uhr.
 - **Stammtisch**: Jeder 1. Freitag im Monat, in einem zentral gelegenen Restaurant in Kiel
-- ~~**Spieletreffen**: Samstags, 10 - 14 Uhr. Vor Ort.~~ _Findet aktuell nicht statt._
 
 ### Erstkontakt & aktuelle Termine per Email-Verteiler
 
